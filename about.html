@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>About — MJB Energy Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  .bio-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 56px; align-items: start; }
+  .bio-img {
+    aspect-ratio: 4/5; border-radius: var(--r); overflow: hidden;
+    background: var(--ink); position: relative;
+  }
+  .bio-img img { width: 100%; height: 100%; object-fit: cover; }
+  .bio-img::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(160deg, transparent 50%, rgba(7,18,14,.5) 100%);
+  }
+  .bio-img .tag {
+    position: absolute; left: 22px; bottom: 22px;
+    background: rgba(7,18,14,.7);
+    color: var(--neon);
+    border: 1px solid rgba(108,255,168,.3);
+    border-radius: 99px; padding: 8px 14px;
+    font-size: 12px; font-weight: 600; letter-spacing: .08em;
+  }
+  @media (max-width: 900px) { .bio-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+  .creds-band { background: var(--paper-2); padding: 80px 0; }
+  .creds-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .cred-card {
+    background: var(--white); border: 1px solid var(--line);
+    border-radius: var(--r); padding: 28px;
+  }
+  .cred-card .k { font-family: var(--display); font-size: 36px; letter-spacing: -.03em; line-height: 1; color: var(--forest); }
+  .cred-card .v { font-size: 14px; color: var(--muted); margin-top: 10px; }
+  @media (max-width: 800px) { .creds-grid { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <div class="brand-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+      </div>
+      <div class="brand-name">MJB Energy Resources<span>Memphis, TN · DOD Tier 1</span></div>
+    </a>
+    <nav class="primary">
+      <a href="about.html" class="active">About</a>
+      <a href="challenges.html">Challenges</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="incentives.html">Incentives</a>
+      <a href="funding.html">Funding</a>
+      <a href="action-plan.html">Action Plan</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="phone"><strong>+1 (901) 653-1183</strong></div>
+      <a class="btn btn-primary" href="contact.html">Book a call <span class="arr">→</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero bg-about">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> <span class="sep">/</span> About</div>
+    <span class="eyebrow light">About MJB</span>
+    <h1 style="margin-top:20px">Strategic energy and<br><span class="accent">financial expertise.</span></h1>
+    <p class="lede">Led by Michael J. Brennan, MJB Energy Resources brings 30+ years of combined experience across engineering, banking, and tax advisory — translating technical opportunity into measurable financial return.</p>
+  </div>
+</section>
+
+<section class="content">
+  <div class="wrap">
+    <div class="bio-grid">
+      <div class="bio-img">
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1200&q=80" alt="" />
+        <span class="tag">● MICHAEL J. BRENNAN</span>
+      </div>
+      <div class="prose">
+        <span class="eyebrow">Principal</span>
+        <h2 style="margin-top:14px">A diverse background, focused on one outcome: ROI.</h2>
+        <p>
+          With a career spanning clean energy, real estate development, investment banking, and mortgage lending, Michael Brennan brings a results-driven approach to optimizing financial and operational efficiencies for commercial portfolios.
+        </p>
+        <p>
+          Michael specializes in delivering high-quality clean energy solutions that enhance commercial real estate portfolios, reduce operating expenses, and drive significant ROI. MJB negotiates utility incentives, rebates, and energy contracts directly on behalf of clients to maximize cost savings.
+        </p>
+        <p>
+          As a DOD Tier 1 Contractor, MJB provides energy enhancement solutions under a "no competitive bid" structure — ensuring top-tier project execution with measurable returns.
+        </p>
+
+        <h3>Disciplines</h3>
+        <ul>
+          <li>Clean energy & infrastructure optimization</li>
+          <li>Commercial real estate development</li>
+          <li>Investment banking & capital structuring</li>
+          <li>Mortgage lending & project finance</li>
+          <li>179D and energy-related tax strategy</li>
+          <li>Mechanical & electrical engineering integration</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="creds-band">
+  <div class="wrap">
+    <span class="eyebrow">Credentials</span>
+    <h2 style="margin-top:14px; margin-bottom:36px">Built on three decades of combined experience.</h2>
+    <div class="creds-grid">
+      <div class="cred-card"><div class="k">30+</div><div class="v">Years combined experience across engineering, banking, tax</div></div>
+      <div class="cred-card"><div class="k">DOD</div><div class="v">Tier 1 contractor under no-competitive-bid structure</div></div>
+      <div class="cred-card"><div class="k">179D</div><div class="v">Specialized tax strategy & incentive capture</div></div>
+      <div class="cred-card"><div class="k">M&E</div><div class="v">Mechanical and electrical engineering integration</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="content">
+  <div class="wrap">
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+      <div>
+        <span class="eyebrow">Ready to talk?</span>
+        <h2 style="margin-top:14px">Let's review your facility.</h2>
+        <p style="color: var(--muted); margin-top: 18px; max-width: 46ch;">
+          Schedule a no-obligation conversation. We'll review your facility, walk through available incentives, and outline a path to measurable savings.
+        </p>
+        <div style="margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap;">
+          <a class="btn btn-primary" href="contact.html">Book a consultation <span class="arr">→</span></a>
+          <a class="btn btn-ghost" href="solutions.html">Explore solutions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot"></span>MJB Energy Resources</div>
+        <p class="blurb">Strategic energy and financial solutions for commercial real estate and DOD facilities. 30+ years of combined expertise in engineering, banking, and tax advisory.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="action-plan.html">Action plan</a>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <a href="incentives.html">Incentives</a>
+        <a href="funding.html">Funding</a>
+        <a href="incentives.html">179D tax strategy</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+19016531183">+1 (901) 653-1183</a>
+        <a href="mailto:MJB@MJBEnergyResources.com">MJB@MJBEnergyResources.com</a>
+        <a href="contact.html">4711 Spottswood Ave.<br>Memphis, TN 38117</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 MJB Energy Resources, Inc. All rights reserved.</div>
+      <div>DOD Tier 1 Contractor</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

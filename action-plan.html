@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Action Plan — MJB Energy Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  .phase {
+    display: grid; grid-template-columns: 180px 1fr; gap: 40px;
+    padding: 40px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+  }
+  .phase:last-child { border-bottom: none; }
+  .phase-num {
+    font-family: var(--display);
+    font-size: 84px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: var(--forest);
+    font-weight: 500;
+  }
+  .phase-num::after {
+    content: ""; display: block; width: 36px; height: 4px;
+    background: var(--neon); margin-top: 14px; border-radius: 3px;
+    box-shadow: 0 0 14px rgba(108,255,168,.4);
+  }
+  .phase h2 { font-size: 32px; }
+  .phase p { color: var(--ink-2); margin-top: 14px; max-width: 60ch; font-size: 16px; }
+  .phase ul {
+    list-style: none; padding: 0; margin: 22px 0 0;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  }
+  .phase ul li {
+    display: grid; grid-template-columns: 20px 1fr; gap: 10px;
+    font-size: 14.5px; color: var(--ink-2);
+    padding: 12px 14px;
+    background: var(--white); border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .phase ul li::before {
+    content: ""; width: 10px; height: 10px; border-radius: 3px;
+    background: var(--neon); margin-top: 6px;
+    box-shadow: 0 0 10px rgba(108,255,168,.5);
+  }
+  @media (max-width: 800px) {
+    .phase { grid-template-columns: 1fr; gap: 16px; }
+    .phase-num { font-size: 56px; }
+    .phase ul { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <div class="brand-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+      </div>
+      <div class="brand-name">MJB Energy Resources<span>Memphis, TN · DOD Tier 1</span></div>
+    </a>
+    <nav class="primary">
+      <a href="about.html">About</a>
+      <a href="challenges.html">Challenges</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="incentives.html">Incentives</a>
+      <a href="funding.html">Funding</a>
+      <a href="action-plan.html" class="active">Action Plan</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="phone"><strong>+1 (901) 653-1183</strong></div>
+      <a class="btn btn-primary" href="contact.html">Book a call <span class="arr">→</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero bg-action">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> <span class="sep">/</span> Action Plan</div>
+    <span class="eyebrow light">Action plan</span>
+    <h1 style="margin-top:20px">From audit to ongoing savings,<br><span class="accent">in four phases.</span></h1>
+    <p class="lede">A defined, repeatable process for identifying opportunity, capturing every incentive, and delivering measurable results — with follow-up service after commissioning.</p>
+  </div>
+</section>
+
+<section class="content">
+  <div class="wrap">
+    <div class="phase">
+      <div class="phase-num">01</div>
+      <div>
+        <span class="eyebrow">Phase 01</span>
+        <h2 style="margin-top:10px">Discovery audit</h2>
+        <p>Site walk, utility analysis, equipment inventory, and ESG baseline. We quantify where money is leaking — across power, thermal, water, lighting, and envelope — and identify which inefficiencies have the highest financial impact.</p>
+        <ul>
+          <li>On-site facility walk-through</li>
+          <li>24-month utility data analysis</li>
+          <li>Equipment age and condition review</li>
+          <li>ESG and baseline performance scoring</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="phase">
+      <div class="phase-num">02</div>
+      <div>
+        <span class="eyebrow">Phase 02</span>
+        <h2 style="margin-top:10px">Strategy & incentives</h2>
+        <p>We design the project scope around the inefficiencies with the best payback and stack every available incentive — utility rebates, 179D tax strategy, kWh set-asides, and project financing. You get a single proposal showing scope, savings, capital, and net cash impact.</p>
+        <ul>
+          <li>Project scope and engineering plan</li>
+          <li>Incentive and rebate capture strategy</li>
+          <li>179D tax modeling</li>
+          <li>Financing structure proposal</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="phase">
+      <div class="phase-num">03</div>
+      <div>
+        <span class="eyebrow">Phase 03</span>
+        <h2 style="margin-top:10px">Implementation</h2>
+        <p>Project execution under DOD Tier 1 standards, with engineering, procurement, install, and commissioning managed end-to-end. We coordinate with utilities and rebate programs in real time so nothing is left on the table.</p>
+        <ul>
+          <li>Engineering and procurement</li>
+          <li>Install and commissioning</li>
+          <li>Utility coordination and rebate filing</li>
+          <li>Quality assurance under DOD Tier 1 standards</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="phase">
+      <div class="phase-num">04</div>
+      <div>
+        <span class="eyebrow">Phase 04</span>
+        <h2 style="margin-top:10px">Follow-up service</h2>
+        <p>After commissioning, we verify savings against the model, monitor performance, and tune systems to keep results on plan over the contract term. Savings only count if they stay real.</p>
+        <ul>
+          <li>Performance verification vs. model</li>
+          <li>Ongoing monitoring and reporting</li>
+          <li>System tuning and optimization</li>
+          <li>Long-term savings assurance</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top: 56px; display: flex; gap: 12px; flex-wrap: wrap;">
+      <a class="btn btn-primary" href="contact.html">Start with a discovery audit <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="solutions.html">See solutions</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot"></span>MJB Energy Resources</div>
+        <p class="blurb">Strategic energy and financial solutions for commercial real estate and DOD facilities. 30+ years of combined expertise in engineering, banking, and tax advisory.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="action-plan.html">Action plan</a>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <a href="incentives.html">Incentives</a>
+        <a href="funding.html">Funding</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+19016531183">+1 (901) 653-1183</a>
+        <a href="mailto:MJB@MJBEnergyResources.com">MJB@MJBEnergyResources.com</a>
+        <a href="contact.html">4711 Spottswood Ave.<br>Memphis, TN 38117</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 MJB Energy Resources, Inc. All rights reserved.</div>
+      <div>DOD Tier 1 Contractor</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

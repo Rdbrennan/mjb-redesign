@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Funding — MJB Energy Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  .fin-hero-grid {
+    display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: stretch;
+  }
+  .fin-points {
+    display: flex; flex-direction: column; gap: 16px;
+  }
+  .fin-point {
+    background: var(--white); border: 1px solid var(--line);
+    border-radius: var(--r); padding: 26px 28px;
+    display: grid; grid-template-columns: 48px 1fr; gap: 18px; align-items: center;
+  }
+  .fin-point .ic {
+    width: 48px; height: 48px; border-radius: 12px;
+    background: var(--ink); color: var(--neon);
+    display: grid; place-items: center;
+  }
+  .fin-point h3 { font-size: 18px; font-weight: 600; }
+  .fin-point p { color: var(--muted); margin-top: 4px; font-size: 14.5px; }
+
+  .stat-card {
+    background: linear-gradient(160deg, var(--ink) 0%, var(--ink-3) 100%);
+    color: var(--paper);
+    border-radius: var(--r);
+    padding: 48px;
+    position: relative; overflow: hidden;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .stat-card::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(50% 80% at 100% 0%, rgba(108,255,168,.18), transparent 65%);
+  }
+  .stat-card > * { position: relative; z-index: 1; }
+  .stat-card .k {
+    font-family: var(--display); font-size: 120px; line-height: 1;
+    letter-spacing: -0.06em; color: var(--neon); font-weight: 500;
+  }
+  .stat-card .l { margin-top: 14px; color: rgba(244,241,233,.7); font-size: 14px; max-width: 32ch; }
+  .stat-card hr { border: none; border-top: 1px solid rgba(244,241,233,.12); margin: 32px 0; }
+  .stat-card .row { display: flex; justify-content: space-between; padding: 10px 0; font-size: 14px; color: rgba(244,241,233,.85); }
+  .stat-card .row span:last-child { font-weight: 600; color: var(--paper); }
+  @media (max-width: 900px) { .fin-hero-grid { grid-template-columns: 1fr; } .stat-card .k { font-size: 80px; } }
+
+  .how { background: var(--paper-2); padding: 80px 0; }
+  .how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .how-card {
+    background: var(--white); border: 1px solid var(--line);
+    border-radius: var(--r); padding: 32px;
+  }
+  .how-card .n {
+    font-family: var(--display); font-size: 48px; line-height: 1;
+    color: var(--forest); letter-spacing: -.03em; margin-bottom: 18px;
+  }
+  .how-card h3 { font-size: 20px; }
+  .how-card p { color: var(--muted); margin-top: 10px; font-size: 14.5px; }
+  @media (max-width: 800px) { .how-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <div class="brand-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+      </div>
+      <div class="brand-name">MJB Energy Resources<span>Memphis, TN · DOD Tier 1</span></div>
+    </a>
+    <nav class="primary">
+      <a href="about.html">About</a>
+      <a href="challenges.html">Challenges</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="incentives.html">Incentives</a>
+      <a href="funding.html" class="active">Funding</a>
+      <a href="action-plan.html">Action Plan</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="phone"><strong>+1 (901) 653-1183</strong></div>
+      <a class="btn btn-primary" href="contact.html">Book a call <span class="arr">→</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero bg-funding">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> <span class="sep">/</span> Funding</div>
+    <span class="eyebrow light">Funding</span>
+    <h1 style="margin-top:20px">Cost-effective financing<br><span class="accent">for clean energy upgrades.</span></h1>
+    <p class="lede">Secure low-interest capital matched to your projected energy savings — so upgrades pay for themselves without disrupting operating budgets.</p>
+  </div>
+</section>
+
+<section class="content">
+  <div class="wrap">
+    <div class="fin-hero-grid">
+      <div class="fin-points">
+        <div class="fin-point">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <div><h3>Secure low-interest capital</h3><p>Starting at 4% APR for qualifying projects.</p></div>
+        </div>
+        <div class="fin-point">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div><h3>Maximize incentives & tax benefits</h3><p>179D and utility incentives stacked into the project financing structure.</p></div>
+        </div>
+        <div class="fin-point">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 12l-4-4-4 4M12 16V8"/></svg></div>
+          <div><h3>Reduce energy costs with $0 upfront</h3><p>Project costs financed against projected savings — preserve your capital.</p></div>
+        </div>
+        <div class="fin-point">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7L9 18l-5-5"/></svg></div>
+          <div><h3>Custom financing structures</h3><p>Amortization schedules engineered to match your real energy savings curve.</p></div>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <span class="eyebrow light">Rates starting at</span>
+        <div class="k">4%</div>
+        <div class="l">APR on qualifying clean-energy capital for commercial & DOD facilities.</div>
+        <hr/>
+        <div class="row"><span>Upfront investment</span><span>$0</span></div>
+        <div class="row"><span>Incentives captured</span><span>Maximum</span></div>
+        <div class="row"><span>Payback matched to</span><span>Energy savings</span></div>
+        <div class="row"><span>Term length</span><span>Custom</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <span class="eyebrow">How it works</span>
+    <h2 style="margin-top:14px; margin-bottom: 36px">From project sizing to drawdown.</h2>
+    <div class="how-grid">
+      <div class="how-card">
+        <div class="n">01</div>
+        <h3>Size the project</h3>
+        <p>We scope the upgrade, model projected savings, and identify all available incentives and tax benefits.</p>
+      </div>
+      <div class="how-card">
+        <div class="n">02</div>
+        <h3>Structure the capital</h3>
+        <p>We engineer a financing structure matched to projected savings — amortization, term, and rate.</p>
+      </div>
+      <div class="how-card">
+        <div class="n">03</div>
+        <h3>Execute and verify</h3>
+        <p>Project executes under DOD Tier 1 standards. Savings verified through commissioning and ongoing monitoring.</p>
+      </div>
+    </div>
+
+    <div style="margin-top: 56px; display: flex; gap: 12px; flex-wrap: wrap;">
+      <a class="btn btn-primary" href="contact.html">See if you qualify <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="incentives.html">Review incentives</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot"></span>MJB Energy Resources</div>
+        <p class="blurb">Strategic energy and financial solutions for commercial real estate and DOD facilities. 30+ years of combined expertise in engineering, banking, and tax advisory.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="action-plan.html">Action plan</a>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <a href="incentives.html">Incentives</a>
+        <a href="funding.html">Funding</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+19016531183">+1 (901) 653-1183</a>
+        <a href="mailto:MJB@MJBEnergyResources.com">MJB@MJBEnergyResources.com</a>
+        <a href="contact.html">4711 Spottswood Ave.<br>Memphis, TN 38117</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 MJB Energy Resources, Inc. All rights reserved.</div>
+      <div>DOD Tier 1 Contractor</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

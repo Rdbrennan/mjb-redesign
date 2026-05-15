@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Solutions — MJB Energy Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  .sol-row {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;
+    padding: 88px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .sol-row:last-child { border-bottom: none; }
+  .sol-row.flip .sol-img { order: 2; }
+  .sol-img {
+    aspect-ratio: 4/3; border-radius: var(--r); overflow: hidden;
+    background: var(--ink); position: relative;
+  }
+  .sol-img img { width: 100%; height: 100%; object-fit: cover; }
+  .sol-img::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(160deg, transparent 50%, rgba(7,18,14,.45) 100%);
+  }
+  .sol-img .num {
+    position: absolute; top: 22px; left: 22px;
+    background: rgba(7,18,14,.7);
+    backdrop-filter: blur(6px);
+    color: var(--neon);
+    border: 1px solid rgba(108,255,168,.3);
+    border-radius: 99px; padding: 8px 14px;
+    font-size: 12px; font-weight: 600; letter-spacing: .08em;
+  }
+  .sol-body .eyebrow { color: var(--forest); }
+  .sol-body h2 { margin-top: 14px; }
+  .sol-body p { color: var(--ink-2); font-size: 17px; margin-top: 18px; max-width: 50ch; }
+  .sol-body ul {
+    list-style: none; padding: 0; margin: 24px 0 0;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .sol-body li {
+    display: grid; grid-template-columns: 22px 1fr; gap: 10px;
+    font-size: 15px; color: var(--ink-2);
+  }
+  .sol-body li::before {
+    content: ""; width: 12px; height: 12px; border-radius: 4px;
+    background: var(--neon); margin-top: 6px;
+    box-shadow: 0 0 12px rgba(108,255,168,.5);
+  }
+  @media (max-width: 900px) {
+    .sol-row { grid-template-columns: 1fr; gap: 32px; padding: 56px 0; }
+    .sol-row.flip .sol-img { order: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <div class="brand-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+      </div>
+      <div class="brand-name">MJB Energy Resources<span>Memphis, TN · DOD Tier 1</span></div>
+    </a>
+    <nav class="primary">
+      <a href="about.html">About</a>
+      <a href="challenges.html">Challenges</a>
+      <a href="solutions.html" class="active">Solutions</a>
+      <a href="incentives.html">Incentives</a>
+      <a href="funding.html">Funding</a>
+      <a href="action-plan.html">Action Plan</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="phone"><strong>+1 (901) 653-1183</strong></div>
+      <a class="btn btn-primary" href="contact.html">Book a call <span class="arr">→</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero bg-solutions">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> <span class="sep">/</span> Solutions</div>
+    <span class="eyebrow light">Solutions</span>
+    <h1 style="margin-top:20px">Six disciplines.<br><span class="accent">One integrated approach.</span></h1>
+    <p class="lede">Cutting-edge solutions in power conditioning, water efficiency, indoor air quality, and thermal transfer technology — maximizing operational savings, ESG impact, and equipment longevity.</p>
+  </div>
+</section>
+
+<section class="content" style="padding-top: 0;">
+  <div class="wrap">
+
+    <div class="sol-row" id="thermal">
+      <div class="sol-img">
+        <span class="num">01 / THERMAL</span>
+        <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1600&q=80" alt="" />
+      </div>
+      <div class="sol-body">
+        <span class="eyebrow">Cooling & refrigeration</span>
+        <h2>Thermal Transfer Technology<br>& Refrigeration Efficiency</h2>
+        <p>Cooling inefficiencies in refrigeration systems quietly raise energy costs and maintenance expenses. Oil buildup and friction reduce compressor efficiency.</p>
+        <ul>
+          <li>Eliminate oil fouling on heat-transfer surfaces</li>
+          <li>Reduce compressor energy demand</li>
+          <li>Extend equipment lifespan and reduce maintenance</li>
+          <li>Measurable savings within the first billing cycle</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sol-row flip" id="air">
+      <div class="sol-img">
+        <span class="num">02 / AIR</span>
+        <img src="https://images.unsplash.com/photo-1631545806609-22c5c1e25f48?auto=format&fit=crop&w=1600&q=80" alt="" />
+      </div>
+      <div class="sol-body">
+        <span class="eyebrow">Air & HVAC</span>
+        <h2>Indoor Air Quality<br>& HVAC Performance</h2>
+        <p>Poor air quality drives higher HVAC operational costs, increased employee absenteeism, and equipment degradation — especially in industrial environments with high metal particle concentration.</p>
+        <ul>
+          <li>Cut HVAC operating cost and demand</li>
+          <li>Lower absenteeism and improve occupant health</li>
+          <li>Protect equipment from particle damage</li>
+          <li>Improve ESG and indoor environmental quality scores</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sol-row" id="roofing">
+      <div class="sol-img">
+        <span class="num">03 / ENVELOPE</span>
+        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1600&q=80" alt="" />
+      </div>
+      <div class="sol-body">
+        <span class="eyebrow">Building envelope</span>
+        <h2>Reflective Roofing</h2>
+        <p>Aging or inefficient roofing systems increase energy loss, HVAC load, and maintenance expenses. Poor insulation leads to heat gain in summer and heat loss in winter.</p>
+        <ul>
+          <li>Reflective surfaces reduce summer cooling load</li>
+          <li>Improved insulation reduces winter heating load</li>
+          <li>Extends roof asset life and reduces maintenance</li>
+          <li>Qualifies for utility rebates and 179D capture</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sol-row flip" id="power">
+      <div class="sol-img">
+        <span class="num">04 / POWER</span>
+        <img src="https://images.unsplash.com/photo-1611365892117-bce9a52ebe87?auto=format&fit=crop&w=1600&q=80" alt="" />
+      </div>
+      <div class="sol-body">
+        <span class="eyebrow">Electrical</span>
+        <h2>Power Quality<br>& Electrical Efficiency</h2>
+        <p>Poor power quality leads to increased maintenance costs, equipment failure, and excessive energy consumption. Low power factor (80 or below) causes inefficiencies and higher electricity bills.</p>
+        <ul>
+          <li>Correct power factor to 95+ to eliminate demand penalties</li>
+          <li>Reduce equipment failure rate and downtime</li>
+          <li>Eliminate harmonics that stress sensitive equipment</li>
+          <li>Lower overall electricity consumption</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sol-row" id="lighting">
+      <div class="sol-img">
+        <span class="num">05 / LIGHTING</span>
+        <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=1600&q=80" alt="" />
+      </div>
+      <div class="sol-body">
+        <span class="eyebrow">Lighting</span>
+        <h2>LED Lighting Strategy<br>& Occupancy Sensing</h2>
+        <p>Lighting inefficiencies drive excessive energy consumption and operational costs. Poor occupancy sensor settings leave lights on unnecessarily — wasting energy and shortening fixture life.</p>
+        <ul>
+          <li>LED retrofits across interior and exterior fixtures</li>
+          <li>Engineered occupancy and daylight sensing strategy</li>
+          <li>Centralized control and remote monitoring</li>
+          <li>Significant rebate capture from utility programs</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sol-row flip" id="water">
+      <div class="sol-img">
+        <span class="num">06 / WATER</span>
+        <img src="https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=1600&q=80" alt="" />
+      </div>
+      <div class="sol-body">
+        <span class="eyebrow">Water</span>
+        <h2>Water Efficiency</h2>
+        <p>Conventional plumbing and irrigation systems run far beyond what facilities actually need. Smart-valve conservation strategies reduce water and sewer cost across operations and grounds.</p>
+        <ul>
+          <li>Smart valve installation across plumbing systems</li>
+          <li>Irrigation controllers tied to real consumption data</li>
+          <li>Leak detection and pressure optimization</li>
+          <li>Reduced water + sewer charges, often 20%+</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-top: 56px; padding-top: 56px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+      <div>
+        <span class="eyebrow">Next step</span>
+        <h2 style="margin-top:12px">See how it pencils out for your facility.</h2>
+      </div>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+        <a class="btn btn-primary" href="contact.html">Book a call <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="funding.html">See financing</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot"></span>MJB Energy Resources</div>
+        <p class="blurb">Strategic energy and financial solutions for commercial real estate and DOD facilities. 30+ years of combined expertise in engineering, banking, and tax advisory.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="action-plan.html">Action plan</a>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <a href="incentives.html">Incentives</a>
+        <a href="funding.html">Funding</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+19016531183">+1 (901) 653-1183</a>
+        <a href="mailto:MJB@MJBEnergyResources.com">MJB@MJBEnergyResources.com</a>
+        <a href="contact.html">4711 Spottswood Ave.<br>Memphis, TN 38117</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 MJB Energy Resources, Inc. All rights reserved.</div>
+      <div>DOD Tier 1 Contractor</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,1100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>MJB Energy Resources — Energy systems that pay for themselves</title>
+<meta name="description" content="MJB Energy Resources designs, finances, and delivers energy efficiency and clean infrastructure upgrades for commercial real estate and DOD facilities." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #07120E;
+    --ink-2: #0E1F19;
+    --ink-3: #16312A;
+    --forest: #1F4D3F;
+    --forest-2: #2E6A57;
+    --neon: #6CFFA8;
+    --neon-2: #9BFFC1;
+    --amber: #FFB547;
+    --amber-2: #FFC76A;
+    --paper: #F4F1E9;
+    --paper-2: #EAE5D6;
+    --line: #DCD5C4;
+    --muted: #5C6A63;
+    --white: #FFFFFF;
+
+    --display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+    --maxw: 1280px;
+    --r: 18px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; }
+
+  h1, h2, h3, h4 {
+    font-family: var(--display);
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    line-height: 1.02;
+    margin: 0;
+  }
+  h1 { font-size: clamp(46px, 7vw, 104px); font-weight: 500; }
+  h2 { font-size: clamp(34px, 4.6vw, 68px); }
+  h3 { font-size: clamp(22px, 2vw, 28px); }
+  p  { margin: 0; }
+
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 28px; }
+
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--forest);
+  }
+  .eyebrow::before {
+    content: ""; width: 8px; height: 8px; border-radius: 99px; background: var(--neon);
+    box-shadow: 0 0 12px var(--neon), 0 0 24px rgba(108,255,168,.4);
+  }
+  .eyebrow.light { color: var(--neon-2); }
+  .eyebrow.muted { color: var(--muted); }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 22px;
+    border-radius: 999px;
+    font-size: 14px; font-weight: 600;
+    transition: transform .15s ease, background .2s ease, color .2s ease, box-shadow .2s ease;
+    cursor: pointer; border: none;
+    white-space: nowrap;
+  }
+  .btn-primary { background: var(--ink); color: var(--paper); }
+  .btn-primary:hover { background: var(--forest); transform: translateY(-1px); }
+  .btn-ghost   { background: transparent; color: var(--ink); border: 1px solid rgba(7,18,14,.18); }
+  .btn-ghost:hover { border-color: var(--ink); }
+  .btn-neon   {
+    background: var(--neon); color: var(--ink);
+    box-shadow: 0 0 0 0 rgba(108,255,168,0);
+  }
+  .btn-neon:hover { box-shadow: 0 0 32px rgba(108,255,168,.5); transform: translateY(-1px); }
+  .btn-amber  { background: var(--amber); color: var(--ink); }
+  .btn-amber:hover { background: var(--amber-2); transform: translateY(-1px); }
+  .btn .arr { transition: transform .2s ease; }
+  .btn:hover .arr { transform: translateX(3px); }
+
+  /* ============ HEADER ============ */
+  header.site {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(244,241,233,.78);
+    backdrop-filter: saturate(140%) blur(16px);
+    -webkit-backdrop-filter: saturate(140%) blur(16px);
+    border-bottom: 1px solid rgba(7,18,14,.06);
+  }
+  .nav {
+    display: flex; align-items: center; gap: 32px;
+    padding: 16px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-mark {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: var(--ink); color: var(--neon);
+    display: grid; place-items: center;
+    position: relative; overflow: hidden;
+  }
+  .brand-mark::after {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(60% 60% at 50% 50%, rgba(108,255,168,.25), transparent 70%);
+  }
+  .brand-mark svg { position: relative; z-index: 1; }
+  .brand-name { font-weight: 600; font-size: 15px; letter-spacing: -0.01em; line-height: 1.2; }
+  .brand-name span { color: var(--muted); font-weight: 500; font-size: 12px; display: block; margin-top: 2px; }
+
+  nav.primary { display: flex; gap: 28px; margin-left: 18px; }
+  nav.primary a {
+    font-size: 14px; color: var(--ink-2); font-weight: 500;
+    transition: color .15s ease;
+  }
+  nav.primary a:hover { color: var(--forest); }
+
+  .nav-right { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+  .phone {
+    font-size: 14px; color: var(--muted);
+    display: none;
+  }
+  .phone strong { color: var(--ink); font-weight: 600; }
+
+  @media (min-width: 1080px) { .phone { display: block; } }
+  @media (max-width: 940px)  { nav.primary { display: none; } }
+
+  /* ============ HERO ============ */
+  .hero {
+    position: relative;
+    background: var(--ink);
+    color: var(--paper);
+    overflow: hidden;
+    padding: 96px 0 120px;
+    border-bottom-left-radius: 32px;
+    border-bottom-right-radius: 32px;
+  }
+  .hero::before {
+    content: ""; position: absolute; inset: 0;
+    background: url("https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=2400&q=80") center/cover;
+    opacity: .35;
+    filter: saturate(110%) contrast(105%);
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(60% 50% at 80% 10%, rgba(108,255,168,.22), transparent 60%),
+      radial-gradient(50% 60% at 0% 100%, rgba(255,181,71,.18), transparent 65%),
+      linear-gradient(180deg, rgba(7,18,14,.55) 0%, rgba(7,18,14,.85) 70%, rgba(7,18,14,.95) 100%);
+  }
+  .hero > * { position: relative; z-index: 2; }
+
+  .hero-top {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 12px; color: rgba(244,241,233,.55);
+    letter-spacing: .14em; text-transform: uppercase;
+    margin-bottom: 80px;
+  }
+  .hero-top .dot { color: var(--neon); margin: 0 8px; }
+  .hero-top .right { display: flex; gap: 24px; }
+
+  .hero h1 {
+    max-width: 17ch;
+    margin-top: 28px;
+  }
+  .hero h1 .accent {
+    background: linear-gradient(120deg, var(--neon) 0%, var(--neon-2) 60%, var(--amber-2) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    position: relative;
+  }
+  .hero .lede {
+    max-width: 52ch;
+    margin-top: 28px;
+    font-size: 19px;
+    color: rgba(244,241,233,.82);
+    line-height: 1.55;
+  }
+  .hero .ctas {
+    margin-top: 36px;
+    display: flex; gap: 12px; flex-wrap: wrap;
+  }
+  .hero .ctas .btn-ghost { color: var(--paper); border-color: rgba(244,241,233,.25); }
+  .hero .ctas .btn-ghost:hover { border-color: var(--paper); }
+
+  .hero-meta {
+    margin-top: 80px;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    padding-top: 36px;
+    border-top: 1px solid rgba(244,241,233,.12);
+  }
+  .hero-meta .k {
+    font-family: var(--display);
+    font-size: clamp(34px, 3.6vw, 52px);
+    letter-spacing: -0.03em;
+    line-height: 1;
+    color: var(--paper);
+  }
+  .hero-meta .k em { font-style: normal; color: var(--neon); }
+  .hero-meta .v { font-size: 13px; color: rgba(244,241,233,.6); margin-top: 10px; }
+  @media (max-width: 760px) { .hero-meta { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+
+  /* ============ MARQUEE ============ */
+  .marquee {
+    overflow: hidden;
+    background: var(--paper);
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .marquee-track {
+    display: flex; gap: 56px;
+    animation: scroll 35s linear infinite;
+    white-space: nowrap;
+    align-items: center;
+  }
+  .marquee-item {
+    font-family: var(--display);
+    font-size: 22px;
+    color: var(--ink-2);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    display: inline-flex; align-items: center; gap: 56px;
+  }
+  .marquee-item::after {
+    content: "✦"; color: var(--forest); opacity: .4;
+  }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  /* ============ SECTION SCAFFOLD ============ */
+  section { padding: 120px 0; }
+  .section-head {
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 60px;
+    align-items: end; margin-bottom: 64px;
+  }
+  .section-head h2 { margin-top: 18px; }
+  .section-head p { color: var(--muted); margin-top: 20px; font-size: 17px; max-width: 52ch; }
+  @media (max-width: 800px) { .section-head { grid-template-columns: 1fr; gap: 24px; } }
+
+  /* ============ ABOUT ============ */
+  .about { background: var(--paper); padding-top: 120px; padding-bottom: 100px; }
+  .about-grid {
+    display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: center;
+  }
+  .about-grid h2 .accent { color: var(--forest); }
+  .about-grid .body { color: var(--ink-2); font-size: 17px; }
+  .about-grid .body p + p { margin-top: 18px; }
+  .about-img {
+    aspect-ratio: 4/5; border-radius: var(--r); overflow: hidden;
+    position: relative;
+    background: var(--ink);
+  }
+  .about-img img { width: 100%; height: 100%; object-fit: cover; }
+  .about-img::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(160deg, rgba(7,18,14,0) 40%, rgba(7,18,14,.55) 100%);
+  }
+  .about-img .tag {
+    position: absolute; left: 22px; bottom: 22px;
+    background: rgba(7,18,14,.7);
+    backdrop-filter: blur(8px);
+    color: var(--neon);
+    border: 1px solid rgba(108,255,168,.3);
+    border-radius: 99px; padding: 8px 14px;
+    font-size: 12px; font-weight: 600; letter-spacing: .08em;
+  }
+  .badges { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .badge {
+    font-size: 12px; font-weight: 600; letter-spacing: .04em;
+    padding: 7px 13px; border-radius: 999px;
+    background: var(--white); border: 1px solid var(--line);
+    color: var(--ink-2);
+  }
+  @media (max-width: 800px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
+
+  /* ============ CHALLENGES ============ */
+  .challenges {
+    background: var(--paper-2);
+    padding: 120px 0;
+    position: relative;
+  }
+  .ch-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  .ch {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    padding: 28px;
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .ch:hover { transform: translateY(-4px); box-shadow: 0 24px 48px -24px rgba(7,18,14,.18); }
+  .ch .ic {
+    width: 52px; height: 52px; border-radius: 14px;
+    background: var(--ink); color: var(--neon);
+    display: grid; place-items: center;
+    margin-bottom: 22px;
+    position: relative; overflow: hidden;
+  }
+  .ch .ic::after {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(70% 70% at 50% 50%, rgba(108,255,168,.18), transparent 70%);
+  }
+  .ch .ic svg { position: relative; z-index: 1; }
+  .ch h3 { font-size: 19px; }
+  .ch p { color: var(--muted); margin-top: 12px; font-size: 14.5px; line-height: 1.55; }
+  @media (max-width: 900px) { .ch-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px) { .ch-grid { grid-template-columns: 1fr; } }
+
+  /* ============ SERVICES ============ */
+  .services { background: var(--ink); color: var(--paper); position: relative; overflow: hidden; }
+  .services::before {
+    content: ""; position: absolute; top: 0; right: -20%; width: 70%; height: 70%;
+    background: radial-gradient(60% 60% at 50% 50%, rgba(108,255,168,.08), transparent 70%);
+    pointer-events: none;
+  }
+  .services h2 { color: var(--paper); }
+  .services .section-head p { color: rgba(244,241,233,.7); }
+
+  .svc-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+    position: relative;
+  }
+  .svc {
+    background: var(--ink-2);
+    border: 1px solid rgba(244,241,233,.08);
+    border-radius: var(--r);
+    overflow: hidden;
+    display: flex; flex-direction: column;
+    transition: border-color .2s ease, transform .25s ease;
+  }
+  .svc:hover { border-color: rgba(108,255,168,.4); transform: translateY(-4px); }
+  .svc .img {
+    aspect-ratio: 16/10; position: relative; overflow: hidden;
+    background: var(--ink-3);
+  }
+  .svc .img img { width: 100%; height: 100%; object-fit: cover; opacity: .85; transition: transform .6s ease, opacity .3s ease; }
+  .svc:hover .img img { transform: scale(1.04); opacity: 1; }
+  .svc .img::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 50%, rgba(7,18,14,.7) 100%);
+  }
+  .svc .img .num {
+    position: absolute; top: 16px; left: 18px; z-index: 2;
+    font-family: var(--display);
+    font-size: 12px; font-weight: 600;
+    letter-spacing: .12em; color: var(--neon);
+    background: rgba(7,18,14,.55);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(108,255,168,.3);
+    padding: 5px 10px; border-radius: 99px;
+  }
+  .svc .body { padding: 26px 26px 30px; flex: 1; display: flex; flex-direction: column; }
+  .svc h3 { color: var(--paper); font-size: 22px; }
+  .svc p { color: rgba(244,241,233,.65); font-size: 14.5px; margin-top: 12px; line-height: 1.55; }
+  .svc .more {
+    margin-top: auto; padding-top: 22px;
+    font-size: 13px; font-weight: 600; color: var(--neon);
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .svc:hover .more .arr { transform: translateX(3px); }
+
+  @media (max-width: 900px) { .svc-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .svc-grid { grid-template-columns: 1fr; } }
+
+  /* ============ PROCESS ============ */
+  .process { background: var(--paper); }
+  .process .timeline {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 24px; position: relative;
+  }
+  .step {
+    padding: 30px 28px;
+    border: 1px solid var(--line);
+    background: var(--white);
+    border-radius: var(--r);
+    position: relative;
+  }
+  .step .n {
+    font-family: var(--display);
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: var(--forest);
+    margin-bottom: 22px;
+  }
+  .step .n::after {
+    content: ""; display: block; width: 28px; height: 3px;
+    background: var(--neon); margin-top: 14px; border-radius: 2px;
+    box-shadow: 0 0 12px rgba(108,255,168,.4);
+  }
+  .step h3 { font-size: 19px; }
+  .step p { color: var(--muted); font-size: 14.5px; margin-top: 12px; }
+  @media (max-width: 900px) { .process .timeline { grid-template-columns: repeat(2, 1fr); } }
+
+  /* ============ INCENTIVES + FUNDING ============ */
+  .incentives { background: var(--paper-2); }
+  .incentives .ic-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+  .ic-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    padding: 36px;
+  }
+  .ic-card .tag {
+    display: inline-block;
+    font-size: 11px; font-weight: 700;
+    padding: 6px 12px; border-radius: 999px;
+    background: var(--ink); color: var(--neon);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  .ic-card h3 { margin-top: 18px; }
+  .ic-card ul {
+    list-style: none; padding: 0; margin: 22px 0 0;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .ic-card li {
+    display: grid; grid-template-columns: 22px 1fr; gap: 12px;
+    font-size: 15px; color: var(--ink-2);
+  }
+  .ic-card li svg { margin-top: 4px; color: var(--forest); flex-shrink: 0; }
+  @media (max-width: 800px) { .incentives .ic-grid { grid-template-columns: 1fr; } }
+
+  /* ============ FINANCING ============ */
+  .financing {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .financing::before {
+    content: ""; position: absolute; inset: 0;
+    background: url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2400&q=80") center/cover;
+    opacity: .18;
+  }
+  .financing::after {
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(40% 60% at 0% 50%, rgba(108,255,168,.15), transparent 60%),
+      radial-gradient(40% 60% at 100% 50%, rgba(255,181,71,.12), transparent 60%),
+      linear-gradient(180deg, rgba(7,18,14,.85), rgba(7,18,14,.92));
+  }
+  .financing > * { position: relative; z-index: 2; }
+  .financing .inner {
+    padding: 110px 0;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .financing h2 { color: var(--paper); }
+  .financing h2 .accent { color: var(--neon); }
+  .financing p { color: rgba(244,241,233,.78); font-size: 17px; margin-top: 22px; max-width: 50ch; }
+  .financing .pills { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .financing .pill {
+    border: 1px solid rgba(244,241,233,.22);
+    border-radius: 999px;
+    padding: 9px 16px;
+    font-size: 13px;
+    color: var(--paper);
+  }
+  .fin-stat {
+    background: rgba(244,241,233,.04);
+    border: 1px solid rgba(244,241,233,.12);
+    border-radius: var(--r);
+    padding: 40px;
+    backdrop-filter: blur(10px);
+  }
+  .fin-stat .k {
+    font-family: var(--display);
+    font-size: clamp(64px, 8vw, 104px);
+    line-height: 1;
+    letter-spacing: -0.05em;
+    color: var(--neon);
+    font-weight: 500;
+  }
+  .fin-stat .l { margin-top: 14px; font-size: 14px; color: rgba(244,241,233,.7); }
+  .fin-stat hr { border: none; border-top: 1px solid rgba(244,241,233,.12); margin: 28px 0; }
+  .fin-stat .row { display: flex; justify-content: space-between; font-size: 14px; padding: 10px 0; color: rgba(244,241,233,.8); }
+  .fin-stat .row span:last-child { font-weight: 600; color: var(--paper); }
+  @media (max-width: 800px) { .financing .inner { grid-template-columns: 1fr; gap: 40px; padding: 72px 0; } }
+
+  /* ============ RESULTS / CASES ============ */
+  .results { background: var(--paper); }
+  .case-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 18px; }
+  .case {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    overflow: hidden;
+    position: relative;
+    min-height: 380px;
+    display: flex; flex-direction: column;
+    transition: transform .25s ease;
+  }
+  .case:hover { transform: translateY(-4px); }
+  .case .img { flex: 1; position: relative; overflow: hidden; background: var(--ink-3); }
+  .case .img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+  .case:hover .img img { transform: scale(1.05); }
+  .case .img::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(7,18,14,.85) 100%);
+  }
+  .case .meta {
+    position: absolute; left: 22px; right: 22px; bottom: 22px;
+    color: var(--paper);
+    z-index: 2;
+  }
+  .case .meta .tag {
+    font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--neon); margin-bottom: 10px; font-weight: 600;
+  }
+  .case .meta h3 { color: var(--paper); font-size: 22px; }
+  .case .meta .kpi { margin-top: 10px; font-size: 14px; color: rgba(244,241,233,.8); }
+  @media (max-width: 900px) { .case-grid { grid-template-columns: 1fr; } .case { min-height: 280px; } }
+
+  /* ============ CTA ============ */
+  .cta { background: var(--paper); padding: 120px 0; }
+  .cta-card {
+    background: linear-gradient(135deg, var(--ink) 0%, var(--ink-3) 100%);
+    color: var(--paper);
+    border-radius: 24px;
+    padding: 72px 64px;
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 48px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-card::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(50% 80% at 100% 0%, rgba(108,255,168,.15), transparent 60%);
+  }
+  .cta-card > * { position: relative; z-index: 1; }
+  .cta-card h2 { color: var(--paper); max-width: 14ch; }
+  .cta-card h2 .accent { color: var(--neon); }
+  .cta-card p { margin-top: 18px; color: rgba(244,241,233,.72); max-width: 44ch; }
+  .cta-meta { display: flex; flex-direction: column; gap: 18px; font-size: 14px; }
+  .cta-meta .row { display: flex; gap: 14px; align-items: center; color: rgba(244,241,233,.85); }
+  .cta-meta .row strong { color: var(--paper); display: block; font-size: 15px; }
+  .cta-meta .row .lab { font-size: 11px; color: rgba(244,241,233,.5); text-transform: uppercase; letter-spacing: .12em; }
+  .cta-meta svg { color: var(--neon); flex-shrink: 0; }
+  @media (max-width: 900px) { .cta-card { grid-template-columns: 1fr; padding: 48px 32px; } }
+
+  /* ============ FOOTER ============ */
+  footer.site {
+    background: var(--ink);
+    color: rgba(244,241,233,.7);
+    padding: 80px 0 32px;
+    font-size: 14px;
+  }
+  .foot-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px;
+  }
+  .foot-grid h4 {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--paper);
+    margin-bottom: 18px;
+  }
+  .foot-grid a { display: block; padding: 6px 0; color: rgba(244,241,233,.7); }
+  .foot-grid a:hover { color: var(--neon); }
+  .foot-grid .blurb { color: rgba(244,241,233,.6); max-width: 36ch; margin-top: 16px; }
+  .foot-brand {
+    font-family: var(--display); font-size: 26px;
+    color: var(--paper); letter-spacing: -0.025em; font-weight: 600;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .foot-brand .dot { width: 10px; height: 10px; border-radius: 99px; background: var(--neon); box-shadow: 0 0 16px var(--neon); }
+  .foot-bottom {
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid rgba(244,241,233,.1);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    font-size: 12px; color: rgba(244,241,233,.5);
+  }
+  @media (max-width: 800px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <div class="brand-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+      </div>
+      <div class="brand-name">MJB Energy Resources<span>Memphis, TN · DOD Tier 1</span></div>
+    </a>
+    <nav class="primary">
+      <a href="about.html">About</a>
+      <a href="challenges.html">Challenges</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="incentives.html">Incentives</a>
+      <a href="funding.html">Funding</a>
+      <a href="action-plan.html">Action Plan</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="phone"><strong>+1 (901) 653-1183</strong></div>
+      <a class="btn btn-primary" href="contact.html">Book a call <span class="arr">→</span></a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <span>Clean Energy <span class="dot">●</span> Infrastructure <span class="dot">●</span> Capital</span>
+      <div class="right">
+        <span>Memphis, TN</span>
+        <span>DOD Tier 1</span>
+      </div>
+    </div>
+    <span class="eyebrow light">Now financing at 4% APR</span>
+    <h1>Energy systems<br>that <span class="accent">pay for themselves.</span></h1>
+    <p class="lede">
+      MJB Energy Resources designs, finances, and delivers efficiency and clean infrastructure upgrades for commercial real estate and DOD facilities — with measurable ROI and zero upfront investment.
+    </p>
+    <div class="ctas">
+      <a class="btn btn-neon" href="contact.html">Schedule a consultation <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="solutions.html">Explore solutions</a>
+    </div>
+
+    <div class="hero-meta">
+      <div><div class="k">30<em>+</em></div><div class="v">Years combined<br>engineering & finance</div></div>
+      <div><div class="k">DOD<em>·</em>T1</div><div class="v">Tier 1 contractor,<br>no competitive bid</div></div>
+      <div><div class="k">$0</div><div class="v">Upfront investment<br>on qualifying projects</div></div>
+      <div><div class="k">179<em>D</em></div><div class="v">Tax strategy & incentive<br>capture</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item">Power Conditioning</span>
+    <span class="marquee-item">LED Lighting</span>
+    <span class="marquee-item">Thermal Transfer</span>
+    <span class="marquee-item">Indoor Air Quality</span>
+    <span class="marquee-item">Reflective Roofing</span>
+    <span class="marquee-item">Water Efficiency</span>
+    <span class="marquee-item">179D Tax Strategy</span>
+    <span class="marquee-item">DOD Tier 1</span>
+    <span class="marquee-item">Power Conditioning</span>
+    <span class="marquee-item">LED Lighting</span>
+    <span class="marquee-item">Thermal Transfer</span>
+    <span class="marquee-item">Indoor Air Quality</span>
+    <span class="marquee-item">Reflective Roofing</span>
+    <span class="marquee-item">Water Efficiency</span>
+    <span class="marquee-item">179D Tax Strategy</span>
+    <span class="marquee-item">DOD Tier 1</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <span class="eyebrow">About MJB</span>
+        <h2 style="margin-top:20px">Strategic energy &<br>financial solutions, led by <span class="accent">Michael J. Brennan.</span></h2>
+        <div class="body" style="margin-top:28px">
+          <p>
+            With a diverse background spanning clean energy, real estate development, investment banking, and mortgage lending, Michael Brennan brings a results-driven approach to optimizing financial and operational efficiencies for commercial portfolios.
+          </p>
+          <p>
+            MJB negotiates utility incentives, rebates, and energy contracts directly on behalf of clients to maximize cost savings. As a DOD Tier 1 Contractor, the firm delivers enhancement solutions under a "no competitive bid" structure — ensuring top-tier execution with measurable returns.
+          </p>
+        </div>
+        <div class="badges">
+          <span class="badge">Clean Energy</span>
+          <span class="badge">Real Estate Development</span>
+          <span class="badge">Investment Banking</span>
+          <span class="badge">Tax Advisory</span>
+          <span class="badge">M&E Engineering</span>
+        </div>
+        <div class="ctas" style="margin-top:32px">
+          <a class="btn btn-primary" href="about.html">More about MJB <span class="arr">→</span></a>
+        </div>
+      </div>
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80" alt="Modern commercial facility interior" />
+        <span class="tag">● ACTIVE PROJECTS</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHALLENGES ============ -->
+<section class="challenges" id="challenges">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Challenges we solve</span>
+        <h2>The hidden costs<br>behind your utility bill.</h2>
+      </div>
+      <p>Most facilities leak money through inefficiencies that don't show up as line items. We find them, quantify them, and engineer them out — across six disciplines.</p>
+    </div>
+
+    <div class="ch-grid">
+      <div class="ch">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <h3>Low power factor</h3>
+        <p>Power factor of 80 or below drives excess consumption, equipment failure, and inflated utility charges.</p>
+      </div>
+      <div class="ch">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+        <h3>Refrigeration drag</h3>
+        <p>Oil buildup and compressor friction quietly raise cooling costs and shorten equipment lifespan.</p>
+      </div>
+      <div class="ch">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg></div>
+        <h3>Poor air quality</h3>
+        <p>Metal particles and humidity overload HVAC systems, increasing absenteeism and maintenance.</p>
+      </div>
+      <div class="ch">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 9 12 2 21 9 21 22 3 22 3 9"/></svg></div>
+        <h3>Aging thermal envelope</h3>
+        <p>Inefficient roofing systems increase HVAC load year-round and create heat gain/loss penalties.</p>
+      </div>
+      <div class="ch">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></div>
+        <h3>Always-on lighting</h3>
+        <p>Poor occupancy sensor configuration leaves lights running for empty rooms and unused zones.</p>
+      </div>
+      <div class="ch">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+        <h3>Wasted water</h3>
+        <p>Conventional plumbing and irrigation systems run far beyond what facilities actually need.</p>
+      </div>
+      <div class="ch">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Unclaimed incentives</h3>
+        <p>Utility rebates, kWh set-asides, and 179D tax benefits left on the table every fiscal year.</p>
+      </div>
+      <div class="ch">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></div>
+        <h3>Capital constraints</h3>
+        <p>Upgrades stall because operating budgets can't absorb upfront costs — even when payback is fast.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow light">Solutions</span>
+        <h2>Six disciplines.<br>One integrated approach.</h2>
+      </div>
+      <p style="color:rgba(244,241,233,.7)">
+        Cutting-edge solutions in power conditioning, water efficiency, indoor air quality, and thermal transfer — maximizing operational savings, ESG impact, and equipment longevity.
+      </p>
+    </div>
+
+    <div class="svc-grid">
+      <a class="svc" href="solutions.html#thermal">
+        <div class="img">
+          <span class="num">01 / THERMAL</span>
+          <img src="https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1200&q=80" alt="" />
+        </div>
+        <div class="body">
+          <h3>Thermal Transfer & Refrigeration</h3>
+          <p>Eliminate oil buildup and compressor friction. Reduce cooling costs and extend equipment life in refrigeration-heavy operations.</p>
+          <span class="more">Read more <span class="arr">→</span></span>
+        </div>
+      </a>
+      <a class="svc" href="solutions.html#air">
+        <div class="img">
+          <span class="num">02 / AIR</span>
+          <img src="https://images.unsplash.com/photo-1631545806609-22c5c1e25f48?auto=format&fit=crop&w=1200&q=80" alt="" />
+        </div>
+        <div class="body">
+          <h3>Indoor Air Quality & HVAC</h3>
+          <p>Cut HVAC operating costs, lower absenteeism, and protect equipment from metal particle degradation.</p>
+          <span class="more">Read more <span class="arr">→</span></span>
+        </div>
+      </a>
+      <a class="svc" href="solutions.html#roofing">
+        <div class="img">
+          <span class="num">03 / ENVELOPE</span>
+          <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=80" alt="" />
+        </div>
+        <div class="body">
+          <h3>Reflective Roofing</h3>
+          <p>Modernize aging roofing systems to reduce energy loss, HVAC load, and long-term maintenance expense.</p>
+          <span class="more">Read more <span class="arr">→</span></span>
+        </div>
+      </a>
+      <a class="svc" href="solutions.html#power">
+        <div class="img">
+          <span class="num">04 / POWER</span>
+          <img src="https://images.unsplash.com/photo-1611365892117-bce9a52ebe87?auto=format&fit=crop&w=1200&q=80" alt="" />
+        </div>
+        <div class="body">
+          <h3>Power Quality & Electrical</h3>
+          <p>Correct low power factor and harmonics — reduce equipment failure, maintenance costs, and excess consumption.</p>
+          <span class="more">Read more <span class="arr">→</span></span>
+        </div>
+      </a>
+      <a class="svc" href="solutions.html#lighting">
+        <div class="img">
+          <span class="num">05 / LIGHTING</span>
+          <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=1200&q=80" alt="" />
+        </div>
+        <div class="body">
+          <h3>LED Strategy & Occupancy Sensing</h3>
+          <p>Engineer lighting and occupancy systems that cut consumption without changing how the space is used.</p>
+          <span class="more">Read more <span class="arr">→</span></span>
+        </div>
+      </a>
+      <a class="svc" href="solutions.html#water">
+        <div class="img">
+          <span class="num">06 / WATER</span>
+          <img src="https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=1200&q=80" alt="" />
+        </div>
+        <div class="body">
+          <h3>Water Efficiency</h3>
+          <p>Smart-valve and conservation strategies that reduce water cost and waste across facilities and grounds.</p>
+          <span class="more">Read more <span class="arr">→</span></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS / ACTION PLAN ============ -->
+<section class="process" id="action-plan">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Action plan</span>
+        <h2>From audit to ongoing<br>savings, in four phases.</h2>
+      </div>
+      <p>A defined, repeatable process for identifying opportunity, capturing every incentive, and delivering measurable results — with follow-up service after commissioning.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="step">
+        <div class="n">01</div>
+        <h3>Discovery audit</h3>
+        <p>Site walk, utility analysis, equipment review, and ESG baseline. We quantify where money is leaking.</p>
+      </div>
+      <div class="step">
+        <div class="n">02</div>
+        <h3>Strategy & incentives</h3>
+        <p>We design the scope and stack every available incentive — rebates, 179D, kWh set-asides, financing.</p>
+      </div>
+      <div class="step">
+        <div class="n">03</div>
+        <h3>Implementation</h3>
+        <p>Project execution under DOD Tier 1 standards. Engineering, procurement, install, commissioning.</p>
+      </div>
+      <div class="step">
+        <div class="n">04</div>
+        <h3>Follow-up service</h3>
+        <p>Verification, ongoing monitoring, and optimization — so the projected savings stay real over time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INCENTIVES ============ -->
+<section class="incentives" id="incentives">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Incentives</span>
+        <h2>We capture every dollar<br>of available incentive.</h2>
+      </div>
+      <p>Energy savings, unique funding structures, kWh set-asides, and 179D tax strategies — combined to maximize ROI for every project.</p>
+    </div>
+
+    <div class="ic-grid">
+      <div class="ic-card">
+        <span class="tag">Program Options</span>
+        <h3 style="margin-top:18px">Interruptible Power Programs</h3>
+        <ul>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span><strong>IP5</strong> — participants receive 5 minutes' notice for all interruptions and a monthly energy discount in exchange.</span>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span><strong>IP30</strong> — 30 minutes' notice, may be called to curtail consumption up to 12 hours/year, with monthly discount and impact-based energy credit.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="ic-card">
+        <span class="tag">Termination Notice</span>
+        <h3 style="margin-top:18px">Contract Flexibility</h3>
+        <ul>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Five-year term with three years' notice.</span>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Five-year initial minimum term, rolling thereafter; three years' notice to terminate.</span>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>IP5 customers using ≤5,000 KW: five-year term with one year's notice.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINANCING ============ -->
+<section class="financing" id="financing">
+  <div class="wrap">
+    <div class="inner">
+      <div>
+        <span class="eyebrow light">Funding</span>
+        <h2 style="margin-top:20px">Cost-effective capital<br>for <span class="accent">clean energy upgrades.</span></h2>
+        <p>
+          Secure low-interest financing matched to your projected energy savings — so upgrades pay for themselves without disrupting operating budgets.
+        </p>
+        <div class="pills">
+          <span class="pill">Rates from 4%</span>
+          <span class="pill">$0 down</span>
+          <span class="pill">Tax-benefit stacking</span>
+          <span class="pill">Custom amortization</span>
+        </div>
+        <div class="ctas" style="margin-top:32px">
+          <a class="btn btn-neon" href="funding.html">See if you qualify <span class="arr">→</span></a>
+        </div>
+      </div>
+
+      <div class="fin-stat">
+        <div class="k">4%</div>
+        <div class="l">Starting interest rate on clean-energy capital</div>
+        <hr/>
+        <div class="row"><span>Upfront investment</span><span>$0</span></div>
+        <div class="row"><span>Incentives captured</span><span>Maximum</span></div>
+        <div class="row"><span>Payback matched to</span><span>Energy savings</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESULTS / CASES ============ -->
+<section class="results">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Where we work</span>
+        <h2>Commercial real estate<br>& DOD facilities.</h2>
+      </div>
+      <p>From distribution centers to federal facilities, MJB delivers under a "no competitive bid" structure with measurable ROI.</p>
+    </div>
+
+    <div class="case-grid">
+      <div class="case">
+        <div class="img">
+          <img src="https://images.unsplash.com/photo-1565891741441-64926e441838?auto=format&fit=crop&w=1600&q=80" alt="" />
+        </div>
+        <div class="meta">
+          <div class="tag">Industrial · Refrigeration</div>
+          <h3>Cold-chain distribution facility</h3>
+          <div class="kpi">Thermal transfer + power conditioning · multi-site rollout</div>
+        </div>
+      </div>
+      <div class="case">
+        <div class="img">
+          <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1200&q=80" alt="" />
+        </div>
+        <div class="meta">
+          <div class="tag">Commercial · Class A</div>
+          <h3>Office portfolio</h3>
+          <div class="kpi">LED + occupancy sensing · 179D capture</div>
+        </div>
+      </div>
+      <div class="case">
+        <div class="img">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=1200&q=80" alt="" />
+        </div>
+        <div class="meta">
+          <div class="tag">Federal · DOD Tier 1</div>
+          <h3>Base infrastructure</h3>
+          <div class="kpi">Power quality, HVAC, envelope · no-bid structure</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA / CONTACT ============ -->
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div class="cta-card">
+      <div>
+        <span class="eyebrow light">Start the conversation</span>
+        <h2 style="margin-top:18px">Let's identify where<br>your facility is <span class="accent">leaking money.</span></h2>
+        <p>
+          Schedule a no-obligation conversation. We'll review your facility, walk through available incentives, and outline a path to measurable savings.
+        </p>
+        <div class="ctas" style="margin-top:30px">
+          <a class="btn btn-neon" href="mailto:MJB@MJBEnergyResources.com">Book a consultation <span class="arr">→</span></a>
+          <a class="btn btn-ghost" style="color:var(--paper); border-color: rgba(244,241,233,.25)" href="tel:+19016531183">Call directly</a>
+        </div>
+      </div>
+      <div class="cta-meta">
+        <div class="row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"></path></svg>
+          <div><div class="lab">Phone</div><strong>+1 (901) 653-1183</strong></div>
+        </div>
+        <div class="row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <div><div class="lab">Email</div><strong>MJB@MJBEnergyResources.com</strong></div>
+        </div>
+        <div class="row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <div><div class="lab">Office</div><strong>4711 Spottswood Ave.<br>Memphis, TN 38117</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot"></span>MJB Energy Resources</div>
+        <p class="blurb">Strategic energy and financial solutions for commercial real estate and DOD facilities. 30+ years of combined expertise in engineering, banking, and tax advisory.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="action-plan.html">Action plan</a>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <a href="incentives.html">Incentives</a>
+        <a href="funding.html">Funding</a>
+        <a href="incentives.html">179D tax strategy</a>
+        <a href="about.html">DOD contracting</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+19016531183">+1 (901) 653-1183</a>
+        <a href="mailto:MJB@MJBEnergyResources.com">MJB@MJBEnergyResources.com</a>
+        <a href="contact.html">4711 Spottswood Ave.<br>Memphis, TN 38117</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 MJB Energy Resources, Inc. All rights reserved.</div>
+      <div>DOD Tier 1 Contractor</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

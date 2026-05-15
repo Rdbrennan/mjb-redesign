@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Challenges — MJB Energy Resources</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+<style>
+  .ch-list { display: flex; flex-direction: column; gap: 16px; }
+  .ch-row {
+    display: grid; grid-template-columns: 60px 1fr 1fr; gap: 32px;
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    align-items: start;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .ch-row:hover { border-color: var(--forest); transform: translateY(-2px); }
+  .ch-row .num {
+    font-family: var(--display); font-size: 36px; line-height: 1;
+    color: var(--forest); font-weight: 500; letter-spacing: -.03em;
+  }
+  .ch-row h3 { font-size: 22px; }
+  .ch-row p { color: var(--muted); font-size: 15px; margin-top: 10px; }
+  .ch-row .sol {
+    border-left: 1px solid var(--line);
+    padding-left: 24px;
+  }
+  .ch-row .sol .lab { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--forest); font-weight: 600; }
+  .ch-row .sol p { color: var(--ink-2); margin-top: 8px; font-size: 15px; }
+  @media (max-width: 800px) {
+    .ch-row { grid-template-columns: 1fr; gap: 16px; }
+    .ch-row .sol { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <div class="brand-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+      </div>
+      <div class="brand-name">MJB Energy Resources<span>Memphis, TN · DOD Tier 1</span></div>
+    </a>
+    <nav class="primary">
+      <a href="about.html">About</a>
+      <a href="challenges.html" class="active">Challenges</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="incentives.html">Incentives</a>
+      <a href="funding.html">Funding</a>
+      <a href="action-plan.html">Action Plan</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="phone"><strong>+1 (901) 653-1183</strong></div>
+      <a class="btn btn-primary" href="contact.html">Book a call <span class="arr">→</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero bg-challenges">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> <span class="sep">/</span> Challenges</div>
+    <span class="eyebrow light">Challenges</span>
+    <h1 style="margin-top:20px">The hidden costs<br>behind your <span class="accent">utility bill.</span></h1>
+    <p class="lede">Most facilities leak money through inefficiencies that don't show up as line items. Here are the issues we find — and what we do about them.</p>
+  </div>
+</section>
+
+<section class="content">
+  <div class="wrap">
+    <div class="ch-list">
+      <div class="ch-row">
+        <div class="num">01</div>
+        <div><h3>Low power factor</h3><p>Power factor of 80 or below quietly drives excess consumption, increases equipment failure rates, and inflates utility charges through reactive power penalties.</p></div>
+        <div class="sol"><div class="lab">MJB Solution</div><p>Install power conditioning equipment and harmonic correction to lift power factor above 95 — reducing demand charges and equipment stress.</p></div>
+      </div>
+
+      <div class="ch-row">
+        <div class="num">02</div>
+        <div><h3>Refrigeration drag</h3><p>Oil buildup on heat-transfer surfaces and compressor friction silently raise cooling costs and shorten refrigeration equipment lifespan.</p></div>
+        <div class="sol"><div class="lab">MJB Solution</div><p>Thermal transfer technology that eliminates oil fouling and reduces compressor energy demand — measurable savings within the first billing cycle.</p></div>
+      </div>
+
+      <div class="ch-row">
+        <div class="num">03</div>
+        <div><h3>Poor indoor air quality</h3><p>Metal particles, humidity, and contaminants overload HVAC systems and drive up absenteeism in industrial environments.</p></div>
+        <div class="sol"><div class="lab">MJB Solution</div><p>HVAC performance enhancements and air-quality systems that protect equipment and reduce HVAC operating cost simultaneously.</p></div>
+      </div>
+
+      <div class="ch-row">
+        <div class="num">04</div>
+        <div><h3>Aging thermal envelope</h3><p>Older roofing systems leak conditioned air year-round, raising HVAC load and creating heat gain in summer, heat loss in winter.</p></div>
+        <div class="sol"><div class="lab">MJB Solution</div><p>Reflective roofing systems with improved insulation — reducing thermal load and extending the roof asset life.</p></div>
+      </div>
+
+      <div class="ch-row">
+        <div class="num">05</div>
+        <div><h3>Always-on lighting</h3><p>Mis-configured occupancy sensors and outdated fixtures leave lights running for rooms that are empty most of the day.</p></div>
+        <div class="sol"><div class="lab">MJB Solution</div><p>LED retrofits combined with engineered occupancy and daylight-sensing strategies — cutting lighting consumption without changing user behavior.</p></div>
+      </div>
+
+      <div class="ch-row">
+        <div class="num">06</div>
+        <div><h3>Wasted water</h3><p>Conventional plumbing and irrigation runs far beyond what facilities actually need — driving water and sewer charges higher than necessary.</p></div>
+        <div class="sol"><div class="lab">MJB Solution</div><p>Smart-valve systems and conservation strategies that reduce water cost and waste across facilities and grounds.</p></div>
+      </div>
+
+      <div class="ch-row">
+        <div class="num">07</div>
+        <div><h3>Unclaimed incentives</h3><p>Utility rebates, kWh set-asides, and 179D tax benefits left on the table every fiscal year because nobody on staff is tracking them.</p></div>
+        <div class="sol"><div class="lab">MJB Solution</div><p>We negotiate utility incentives, rebates, and contracts directly — and stack 179D tax strategies to maximize ROI for every upgrade.</p></div>
+      </div>
+
+      <div class="ch-row">
+        <div class="num">08</div>
+        <div><h3>Capital constraints</h3><p>Upgrades stall because operating budgets can't absorb upfront cost — even when payback is short and savings are large.</p></div>
+        <div class="sol"><div class="lab">MJB Solution</div><p>Low-interest capital (from 4%) matched to projected energy savings — projects pay for themselves with zero upfront investment.</p></div>
+      </div>
+    </div>
+
+    <div style="margin-top: 56px; display: flex; gap: 12px; flex-wrap: wrap;">
+      <a class="btn btn-primary" href="solutions.html">See our solutions <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="contact.html">Schedule a facility review</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot"></span>MJB Energy Resources</div>
+        <p class="blurb">Strategic energy and financial solutions for commercial real estate and DOD facilities. 30+ years of combined expertise in engineering, banking, and tax advisory.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="challenges.html">Challenges</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="action-plan.html">Action plan</a>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <a href="incentives.html">Incentives</a>
+        <a href="funding.html">Funding</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+19016531183">+1 (901) 653-1183</a>
+        <a href="mailto:MJB@MJBEnergyResources.com">MJB@MJBEnergyResources.com</a>
+        <a href="contact.html">4711 Spottswood Ave.<br>Memphis, TN 38117</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 MJB Energy Resources, Inc. All rights reserved.</div>
+      <div>DOD Tier 1 Contractor</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
